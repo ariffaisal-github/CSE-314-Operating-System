@@ -34,7 +34,7 @@ This repositoy contains implementation of assignments from Operating System cour
   
     **Offline 4**
 
-   [![zarif98sjs/xv6-memory-management-walkthrough - GitHub](https://gh-card.dev/repos/zarif98sjs/xv6-memory-management-walkthrough.svg?fullname=)](https://github.com/zarif98sjs/xv6-memory-management-walkthrough)
+   <!-- [![zarif98sjs/xv6-memory-management-walkthrough - GitHub](https://gh-card.dev/repos/zarif98sjs/xv6-memory-management-walkthrough.svg?fullname=)](https://github.com/zarif98sjs/xv6-memory-management-walkthrough) -->
 
     - [Problem Statement](Offline%204%20(Xv6%20Memory%20Management)/xv6-mm-assignment)
     - [Solution](Offline%204%20(Xv6%20Memory%20Management))
